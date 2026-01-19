@@ -5,10 +5,12 @@ using SafeCam.Utilities.Enums;
 using SafeCam.Utilities.Extensions;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.AspNetCore.Authorization;
 
 namespace SafeCam.Areas.Admin.Controllers
 {
     [Area("Admin")]
+    //[Authorize(Roles ="Admin,Moderator")]
     public class WorkerController : Controller
     {
         private readonly AppDbContext _context;

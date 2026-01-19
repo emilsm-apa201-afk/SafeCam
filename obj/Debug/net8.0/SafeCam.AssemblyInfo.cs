@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SafeCam")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a1bb77264ba360e288da77fa3325814c59a0dd07")]
 [assembly: System.Reflection.AssemblyProductAttribute("SafeCam")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SafeCam")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

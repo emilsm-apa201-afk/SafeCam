@@ -52,6 +52,8 @@ namespace SafeCam.Controllers
                 }
             }
 
+            await _userManager.AddToRoleAsync(user, UserRole.Member.ToString());
+
             await _signInManager.SignInAsync(user, false);
 
             return RedirectToAction(nameof(HomeController.Index), "Home");
@@ -80,7 +82,7 @@ namespace SafeCam.Controllers
             }
             var result = await _signInManager.PasswordSignInAsync(user, loginVM.Password, loginVM.IsPersisted, true);
 
-            if (result.Succeeded)
+            if (!result.Succeeded)
             {
                 ModelState.AddModelError("", "password invalid");
                 return View();
